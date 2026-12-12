@@ -2,7 +2,7 @@
 
 <a href="https://lemomo-ai.github.io/lemo-opuscar/"><img src="docs/readme/cover-en.webp" width="100%" alt="Lemo-Opuscar: the long workbench at night, OPUSCAR set in wood type"></a>
 
-# Lemo-Opuscar
+# animasi-vidio
 
 **<!--n-->99<!--/n--> film styles for your coding agent. Pick one, bring your story, and the agent makes the film, entirely in code.**
 
